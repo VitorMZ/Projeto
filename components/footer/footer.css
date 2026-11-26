@@ -1,0 +1,156 @@
+footer {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: var(--colorFotHedBg);
+    color: #FFFDF0;
+    padding: 4rem 5.5rem 3rem;
+    font-family: Arial, Helvetica, sans-serif;
+    user-select: none;
+}
+
+/* ---------- Parte superior ---------- */
+.footer-top {
+    display: grid;
+    grid-template-columns: 1.75fr 1fr 1.15fr 1.15fr;
+    align-items: center;
+    padding-bottom: 3.5rem;
+    border-bottom: 1px solid var(--border-footer);
+}
+
+/* Marca (mesmo estilo do header) */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo h1 {
+    padding-left: 20px;
+    font-family: var(--font-primary);
+    font-size: 2em;
+    font-weight: bold;
+    color: var(--text-light);
+}
+
+.brand p {
+    max-width: 17rem;
+    margin-top: 1.4rem;
+    font-size: 0.8rem;
+    line-height: 1.65;
+}
+
+/* Colunas de links */
+.column h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 1.3rem;
+}
+
+.column ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+    list-style: none;
+}
+
+.column a {
+    display: inline-block;
+    color: var(--text-cream);
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 400;
+    transition: transform 0.25s ease, text-shadow 0.25s ease;
+}
+
+.column a:hover {
+    transform: translateY(-3px);
+    text-shadow: 0 8px 18px var(--shadow-hover);
+}
+
+/* Contato */
+.contact li {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.8rem;
+}
+
+.contact img {
+    width: 0.95rem;
+    height: 0.95rem;
+    flex-shrink: 0;
+}
+
+/* ---------- Parte inferior ---------- */
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: 2.4rem;
+}
+
+.footer-bottom p {
+    font-size: 0.75rem;
+}
+
+.socials {
+    display: flex;
+    gap: 0.9rem;
+}
+
+.socials a {
+    display: grid;
+    place-items: center;
+    width: 2.1rem;
+    height: 2.1rem;
+    background-color: var(--color-dark);
+    border-radius: 50%;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.socials a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px var(--shadow-hover);
+}
+
+.socials img {
+    width: 1rem;
+    height: 1rem;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 900px) {
+    .logo h1 {
+        font-size: 1.3rem;
+        padding-left: 12px;
+    }
+
+    footer {
+        padding: 3rem 2rem 2rem;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 2.5rem 1.5rem;
+    }
+
+    .brand {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 520px) {
+    .logo h1 {
+        font-size: 1.05rem;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+}

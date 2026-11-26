@@ -1,0 +1,28 @@
+:root {
+  --color-primary: #0057a3;
+  --color-accent: #ffcc00;
+  --text-light: #fff;
+  --font-primary: Arial, sans-serif;
+
+  /* Cores do header e footer */
+  --colorFotHedBg: #D1B900;
+  --color-dark: #073B4C;
+  --color-highlight: #FFD166;
+  --color-muted: #576F76;
+  --color-black: #000;
+
+  /* Textos */
+  --text-cream: #FFFDF0;
+  --text-dark: #333;
+
+  /* Fundos da página */
+  --bg-light: #f9f9f9;
+  --bg-body: rgb(182, 182, 182);
+
+  /* Cards de destino */
+  --bg-card-text: #DCE6FF;
+
+  /* Detalhes */
+  --border-footer: rgba(0, 0, 0, 0.45);
+  --shadow-hover: rgba(0, 0, 0, 0.25);
+}
