@@ -5,6 +5,7 @@
     width: 100%;
     max-width: 480px;
     margin: 0 auto;
+    margin-bottom: 3rem;
     padding: 0 1.5rem 0 3.5rem;
     background-color: var(--text-light);
     border-radius: 12px;
@@ -32,7 +33,7 @@ input::placeholder {
 }
 
 /* Remove o "x" nativo do input type="search" */
-input::-webkit-search-cancel-button {
+input:-webkit-search-cancel-button {
     display: none;
 }
 

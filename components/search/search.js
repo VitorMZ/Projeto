@@ -1,10 +1,10 @@
 const template = document.createElement('template');
 template.innerHTML = `
-  <link rel="stylesheet" href="./search/search.css">
+  <link rel="stylesheet" href="${new URL('../search/search.css', import.meta.url).href}">
   <div class="search">
     <input type="search" id="search-input" placeholder="Qual seu destino?" aria-label="Qual seu destino?" autocomplete="off">
     <button type="button" class="search-btn" aria-label="Buscar">
-      <img src="images/search/lupa.png" alt="">
+      <img src="../images/search/lupa.png" alt="">
     </button>
   </div>
 `;
@@ -30,25 +30,6 @@ class SearchComponent extends HTMLElement {
     this.input?.removeEventListener('input', this.handleInput);
     this.input?.removeEventListener('keydown', this.handleSubmit);
     this.button?.removeEventListener('click', this.handleSubmit);
-  }
-
-  // Avisa a página a cada letra digitada
-  handleInput() {
-    this.emitSearch();
-  }
-
-  // Enter ou clique na lupa também disparam a busca
-  handleSubmit(event) {
-    if (event.type === 'keydown' && event.key !== 'Enter') return;
-    this.emitSearch();
-  }
-
-  emitSearch() {
-    this.dispatchEvent(new CustomEvent('search', {
-      detail: { value: this.input.value.trim() },
-      bubbles: true,
-      composed: true,
-    }));
   }
 }
 
