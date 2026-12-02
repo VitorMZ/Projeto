@@ -17,7 +17,6 @@ nav{
     justify-content: space-between;
     width: 60%;
     height: 100%;
-    padding: auto;
 }
 
 ul{
@@ -27,11 +26,6 @@ ul{
     justify-content: space-between;
     padding-right: 40px;
     padding-left: 100px;
-}
-
-li{
-    display: inline;
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 a {
@@ -69,12 +63,6 @@ a:hover {
     padding-left: 20px;
 }
 
-.plan{
-    display: flex;
-    height: 100%;
-    color: var(--color-highlight);
-}
-
 .voltaInicio{
     color: var(--color-dark);
 }
@@ -85,6 +73,7 @@ a:hover {
 
 .plan {
     display: flex;
+    height: 100%;
     align-items: center;
     padding: 1.2rem;
     background-color: var(--color-black);

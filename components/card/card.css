@@ -50,7 +50,6 @@
 
 .card-text {
     display: flex;
-    height: 68%;
     flex: 1;
     flex-direction: column;
     justify-content: space-between;

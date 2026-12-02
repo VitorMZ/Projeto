@@ -15,16 +15,6 @@ body {
   grid-template-rows: min-content 1fr min-content;
 }
 
-.page{
-  width: 1280px;
-  margin: auto;
-  background-color: var(--color-black);
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  color: var(--text-light);
-}
-
 main {
   display: flex;
   flex-direction: column;

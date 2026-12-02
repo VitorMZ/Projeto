@@ -1,6 +1,4 @@
 :root {
-  --color-primary: #0057a3;
-  --color-accent: #ffcc00;
   --text-light: #fff;
   --font-primary: Arial, sans-serif;
 
@@ -17,7 +15,6 @@
 
   /* Fundos da página */
   --bg-light: #f9f9f9;
-  --bg-body: rgb(182, 182, 182);
 
   /* Cards de destino */
   --bg-card-text: #DCE6FF;
