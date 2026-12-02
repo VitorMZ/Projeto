@@ -5,7 +5,7 @@ template.innerHTML = `
     <div class="footer-top">
       <div class="brand">
         <div class="logo">
-          <img src="${new URL('../../images/destino_tupiniquim_logo.png', import.meta.url).href}" alt="Logo Destino Tupiniquim">
+          <img src="../../images/destino_tupiniquim_logo.png" alt="Logo Destino Tupiniquim">
           <h1>Destino Tupiniquim</h1>
         </div>
         <p>
