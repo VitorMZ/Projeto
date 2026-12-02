@@ -1,7 +1,6 @@
 export class searchPage extends HTMLElement {
   connectedCallback() {
     this.innerHTML =  `
-                    <link rel="stylesheet" href="${new URL('../search/search.css', import.meta.url).href}">
                     <app-search></app-search>
                     <section class="destinos">
                                 <app-card

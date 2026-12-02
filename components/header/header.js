@@ -3,8 +3,8 @@ template.innerHTML = `
   <link rel="stylesheet" href="${new URL('./header.css', import.meta.url).href}">
 <header>
         <div class="logo">
-            <img src="" alt="logoEmpr">
-            <h1>Destino Tupiniquin</h1>
+            <img src="${new URL('../../images/destino_tupiniquim_logo.png', import.meta.url).href}" alt="Logo Destino Tupiniquim">
+            <h1>Destino Tupiniquim</h1>
         </div>
         <a href="" class="menu-icon" role="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
             <span></span>

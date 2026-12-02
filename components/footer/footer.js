@@ -7,8 +7,8 @@ template.innerHTML = `
     <div class="footer-top">
       <div class="brand">
         <div class="logo">
-          <img src="" alt="logoEmpr">
-          <h1>Destino Tupiniquin</h1>
+          <img src="${new URL('../../images/destino_tupiniquim_logo.png', import.meta.url).href}" alt="Logo Destino Tupiniquim">
+          <h1>Destino Tupiniquim</h1>
         </div>
         <p>
           Sua conexão direta com os melhores destinos do Brasil. Descubra e viva

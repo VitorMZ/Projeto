@@ -23,6 +23,14 @@ footer {
     align-items: center;
 }
 
+.logo img {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
 .logo h1 {
     padding-left: 20px;
     font-family: var(--font-primary);

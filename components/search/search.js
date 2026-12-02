@@ -14,22 +14,6 @@ class SearchComponent extends HTMLElement {
     super();
     this.attachShadow({ mode: 'open' });
     this.shadowRoot.appendChild(template.content.cloneNode(true));
-    this.handleInput = this.handleInput.bind(this);
-    this.handleSubmit = this.handleSubmit.bind(this);
-  }
-
-  connectedCallback() {
-    this.input = this.shadowRoot.querySelector('input');
-    this.button = this.shadowRoot.querySelector('.search-btn');
-    this.input.addEventListener('input', this.handleInput);
-    this.input.addEventListener('keydown', this.handleSubmit);
-    this.button.addEventListener('click', this.handleSubmit);
-  }
-
-  disconnectedCallback() {
-    this.input?.removeEventListener('input', this.handleInput);
-    this.input?.removeEventListener('keydown', this.handleSubmit);
-    this.button?.removeEventListener('click', this.handleSubmit);
   }
 }
 

@@ -50,8 +50,17 @@ a:hover {
 
 .logo{
     display: flex;
+    align-items: center;
     height: 100%;
     width: 40%;
+}
+
+.logo img{
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
 }
 
 .logo h1{

@@ -45,7 +45,6 @@ input:-webkit-search-cancel-button {
     background: transparent;
     color: var(--text-dark);
     cursor: pointer;
-    transition: transform 0.25s ease;
 }
 
 @media (max-width: 520px) {
