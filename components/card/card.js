@@ -7,7 +7,7 @@ template.innerHTML = `
       <h2 class="card-title"></h2>
       <div class="card-text">
         <p class="card-desc"></p>
-        <p class="card-cta">Agende sua viagem!</p>
+        <a class="card-cta">Agende sua viagem!</a>
       </div>
     </div>
   </article>
@@ -15,7 +15,7 @@ template.innerHTML = `
 
 class CardComponent extends HTMLElement {
   static get observedAttributes() {
-    return ['title', 'image', 'description'];
+    return ['title', 'image', 'description', 'href', 'target'];
   }
 
   constructor() {
@@ -39,6 +39,12 @@ class CardComponent extends HTMLElement {
     img.alt = title;
     this.shadowRoot.querySelector('.card-title').textContent = title;
     this.shadowRoot.querySelector('.card-desc').textContent = this.getAttribute('description') ?? '';
+
+    // Link opcional: sem o atributo "href" o card fica sem link (não clicável).
+    // Com "href" o card inteiro vira clicável (veja .card-cta::after no CSS).
+    const cta = this.shadowRoot.querySelector('.card-cta');
+    const href = this.getAttribute('href');
+    const target = this.getAttribute('target');
   }
 }
 

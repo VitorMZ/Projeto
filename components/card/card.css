@@ -3,6 +3,7 @@
 }
 
 .card {
+    position: relative;
     display: flex;
     align-items: stretch;
     gap: 0.5rem;
@@ -64,7 +65,31 @@
 }
 
 .card-cta {
+    color: inherit;
     text-align: center;
+    text-decoration: none;
+}
+
+/* Só quando o card tem link (href): cursor e área clicável */
+.card-cta[href] {
+    cursor: pointer;
+}
+
+/* Estica a área clicável do link para cobrir o card inteiro */
+.card-cta[href]::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 18px;
+}
+
+.card-cta[href]:hover {
+    text-decoration: underline;
+}
+
+.card:has(.card-cta[href]:focus-visible) {
+    outline: 3px solid var(--color-dark);
+    outline-offset: 2px;
 }
 
 /* ---------- Celular ---------- */
