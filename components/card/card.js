@@ -45,6 +45,30 @@ class CardComponent extends HTMLElement {
     const cta = this.shadowRoot.querySelector('.card-cta');
     const href = this.getAttribute('href');
     const target = this.getAttribute('target');
+
+    // Cada <app-card> recebe seu próprio href, definido no HTML da página.
+    // Sem href (ou com href vazio), o CTA permanece sem navegação.
+    if (href) {
+      cta.setAttribute('href', href);
+
+      if (target) {
+        cta.setAttribute('target', target);
+      } else {
+        cta.removeAttribute('target');
+      }
+
+      // Evita que uma nova aba aberta por target="_blank" tenha acesso
+      // à janela de origem.
+      if (target === '_blank') {
+        cta.setAttribute('rel', 'noopener noreferrer');
+      } else {
+        cta.removeAttribute('rel');
+      }
+    } else {
+      cta.removeAttribute('href');
+      cta.removeAttribute('target');
+      cta.removeAttribute('rel');
+    }
   }
 }
 
