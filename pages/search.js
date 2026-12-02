@@ -1,5 +1,14 @@
+/*
+ * Página que apresenta os destinos disponíveis.
+ * Ao ser conectada ao documento, insere o componente de busca e uma grade
+ * de cartões preenchidos com os dados de cada destino.
+ */
+
+// Componente de página responsável por montar a listagem de destinos.
 export class searchPage extends HTMLElement {
+  // Quando a página é conectada, insere o campo de busca e os cartões no elemento.
   connectedCallback() {
+    // Cada <app-card> recebe seus dados por atributos, que são lidos pelo componente Card.
     this.innerHTML =  `
                     <app-search></app-search>
                     <section class="destinos">

@@ -1,3 +1,9 @@
+/*
+ * Estilos do cabeçalho, incluindo marca, links, botão hambúrguer e navegação.
+ * As media queries reorganizam o cabeçalho para telas menores.
+ */
+
+/* Barra principal do cabeçalho, com marca à esquerda e navegação à direita. */
 header {
     display: flex;
     width: 100%;
@@ -11,6 +17,7 @@ header {
     user-select: none;
 }
 
+/* Área que agrupa os links e o botão Planejar Viagem. */
 nav{
     display: flex;
     align-items: center;
@@ -19,6 +26,7 @@ nav{
     height: 100%;
 }
 
+/* Exibe os itens de navegação em linha e remove os marcadores da lista. */
 ul{
     display: flex;
     gap: 30px;
@@ -28,6 +36,7 @@ ul{
     padding-left: 100px;
 }
 
+/* Estilo padrão dos links do cabeçalho. */
 a {
     display: inline-block;
     text-decoration: none;
@@ -42,6 +51,7 @@ a:hover {
     text-shadow: 0 8px 18px var(--shadow-hover);
 }
 
+/* Agrupa horizontalmente o logotipo e o nome do projeto. */
 .logo{
     display: flex;
     align-items: center;
@@ -71,6 +81,7 @@ a:hover {
     color: var(--color-dark);   
 }
 
+/* Destaque visual do link Planejar Viagem. */
 .plan {
     display: flex;
     height: 100%;
@@ -99,6 +110,7 @@ a:hover {
 }
 
 /* ---------- Botão hambúrguer (escondido no desktop) ---------- */
+/* Botão hambúrguer: fica oculto em telas grandes e aparece em telas menores. */
 .menu-icon {
     display: none;
     flex-direction: column;
@@ -116,6 +128,7 @@ a:hover {
     text-shadow: none;
 }
 
+/* Cada span representa uma das três linhas do ícone hambúrguer. */
 .menu-icon span {
     display: block;
     width: 100%;
@@ -125,19 +138,23 @@ a:hover {
     transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
+/* Quando aberto, a primeira linha gira para formar parte de um X. */
 .menu-icon.open span:nth-child(1) {
     transform: translateY(9px) rotate(45deg);
 }
 
+/* A linha central desaparece durante a transformação do ícone. */
 .menu-icon.open span:nth-child(2) {
     opacity: 0;
 }
 
+/* A terceira linha completa o X que representa o menu aberto. */
 .menu-icon.open span:nth-child(3) {
     transform: translateY(-9px) rotate(-45deg);
 }
 
 /* ---------- Tablet e celular ---------- */
+/* Tablet/celular: permite quebra de linha e transforma a navegação em menu expansível. */
 @media (max-width: 900px) {
     header {
         flex-wrap: wrap;
@@ -188,6 +205,7 @@ a:hover {
     }
 }
 
+/* Ajustes adicionais para celulares com largura muito pequena. */
 @media (max-width: 420px) {
     .logo h1 {
         font-size: 1.05rem;

@@ -1,9 +1,17 @@
+/*
+ * Estilos globais da página de destinos.
+ * Define o reset básico, a estrutura geral do body, o espaçamento do conteúdo
+ * e a grade responsiva que organiza os cartões.
+ */
+
+/* Reset básico: remove margens e preenchimentos padrão e facilita o cálculo das dimensões. */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+/* Estrutura geral em três linhas: cabeçalho, conteúdo principal e rodapé. */
 body {
   background: var(--bg-light);
   color: var(--text-dark);
@@ -15,6 +23,7 @@ body {
   grid-template-rows: min-content 1fr min-content;
 }
 
+/* Organiza verticalmente o conteúdo principal e define espaçamento interno. */
 main {
   display: flex;
   flex-direction: column;
@@ -22,6 +31,7 @@ main {
   padding: 3rem 2rem;
 }
 
+/* Grade de cartões em duas colunas, centralizada e com largura máxima. */
 .destinos {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -31,12 +41,14 @@ main {
   margin: 0 auto;
 }
 
+/* Diminui o espaço entre os cartões em telas médias. */
 @media (max-width: 1100px) {
   .destinos {
     gap: 2rem 3rem;
   }
 }
 
+/* Em telas menores, a grade passa a exibir um cartão por linha. */
 @media (max-width: 900px) {
   .destinos {
     grid-template-columns: 1fr;

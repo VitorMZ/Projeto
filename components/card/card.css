@@ -1,7 +1,15 @@
+/*
+ * Estilos internos do cartão de destino.
+ * :host representa o próprio elemento <app-card>, enquanto as demais classes
+ * estilizam os elementos criados dentro do Shadow DOM.
+ */
+
+/* Faz o elemento <app-card> se comportar como um bloco na página. */
 :host {
     display: block;
 }
 
+/* Caixa principal do cartão: organiza imagem e conteúdo lado a lado. */
 .card {
     position: relative;
     display: flex;
@@ -18,11 +26,13 @@
     user-select: none;
 }
 
+/* Eleva suavemente o cartão e adiciona sombra quando o mouse passa sobre ele. */
 .card:hover {
     transform: translateY(-3px);
     box-shadow: 0 8px 18px var(--shadow-hover);
 }
 
+/* Imagem do destino: ocupa uma parte do cartão e preserva o enquadramento. */
 .card-img {
     flex: 0 0 38%;
     width: 48%;
@@ -33,6 +43,7 @@
     background-color: var(--bg-light);
 }
 
+/* Área de conteúdo textual, organizada em coluna. */
 .card-body {
     display: flex;
     flex: 1;
@@ -41,6 +52,7 @@
     min-width: 0;
 }
 
+/* Título do destino. */
 .card-title {
     padding-top: 0.1rem;
     font-size: 1rem;
@@ -48,6 +60,7 @@
     text-align: center;
 }
 
+/* Fundo e organização da descrição e da chamada para ação. */
 .card-text {
     display: flex;
     flex: 1;
@@ -63,6 +76,7 @@
     text-align: center;
 }
 
+/* Aparência do link de ação. */
 .card-cta {
     color: inherit;
     text-align: center;
@@ -92,6 +106,7 @@
 }
 
 /* ---------- Celular ---------- */
+/* Em telas estreitas, empilha a imagem acima do conteúdo. */
 @media (max-width: 520px) {
     .card {
         flex-direction: column;

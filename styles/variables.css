@@ -1,3 +1,10 @@
+/*
+ * Variáveis CSS globais.
+ * Centraliza cores, fontes, fundos, bordas e sombras para manter a identidade visual
+ * consistente e facilitar alterações de tema.
+ */
+
+/* Variáveis disponíveis globalmente em todas as folhas de estilo que as importarem. */
 :root {
   --text-light: #fff;
   --font-primary: Arial, sans-serif;

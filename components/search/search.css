@@ -1,3 +1,9 @@
+/*
+ * Aparência do campo de busca e do botão com ícone.
+ * A largura máxima centraliza o controle e a media query reduz o recuo em celulares.
+ */
+
+/* Contêiner do campo e botão: centralizado e com aparência de caixa única. */
 .search {
     display: flex;
     align-items: center;
@@ -15,6 +21,7 @@
     user-select: none;
 }
 
+/* Campo de texto flexível que ocupa o espaço disponível dentro da busca. */
 input {
     flex: 1;
     min-width: 0;
@@ -27,6 +34,7 @@ input {
     color: var(--text-dark);
 }
 
+/* Cor e opacidade do texto de orientação dentro do campo. */
 input::placeholder {
     color: var(--text-dark);
     opacity: 0.8;
@@ -37,6 +45,7 @@ input::-webkit-search-cancel-button {
     display: none;
 }
 
+/* Remove o visual padrão do botão e centraliza o ícone de lupa. */
 .search-btn {
     display: grid;
     place-items: center;
@@ -47,6 +56,7 @@ input::-webkit-search-cancel-button {
     cursor: pointer;
 }
 
+/* Reduz o espaçamento interno em dispositivos móveis. */
 @media (max-width: 520px) {
     .search {
         padding-left: 1.25rem;

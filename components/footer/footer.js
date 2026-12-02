@@ -1,4 +1,12 @@
+/*
+ * Componente de rodapé do site.
+ * O HTML é guardado em um template e inserido no Shadow DOM quando o componente
+ * é construído. O CSS do rodapé é carregado como recurso separado.
+ */
+
+// Cria um template que armazena o HTML do rodapé antes de inseri-lo na página.
 const template = document.createElement('template');
+// Estrutura do rodapé: identidade da marca, navegação, contato e redes sociais.
 template.innerHTML = `
   <link rel="stylesheet" href="${new URL('./footer.css', import.meta.url).href}">
   <footer>
@@ -66,10 +74,14 @@ template.innerHTML = `
   </footer>
 `;
 
+// Define o elemento personalizado <app-footer>.
 class FooterComponent extends HTMLElement {
+  // Prepara o componente assim que uma instância é criada.
   constructor() {
     super();
+    // Isola o HTML e os estilos do rodapé no Shadow DOM.
     this.attachShadow({ mode: 'open' });
+    // Insere uma cópia do template nesta instância do rodapé.
     this.shadowRoot.appendChild(template.content.cloneNode(true));
   }
 }
