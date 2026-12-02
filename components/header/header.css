@@ -56,9 +56,11 @@ a:hover {
 }
 
 .logo img{
-    width: 56px;
-    height: 56px;
+    width: 88px;
+    height: 88px;
+    border: 3px solid var(--text-cream);
     border-radius: 50%;
+    box-sizing: border-box;
     object-fit: cover;
     flex-shrink: 0;
 }
@@ -156,6 +158,11 @@ a:hover {
     .logo {
         width: auto;
         align-items: center;
+    }
+
+    .logo img {
+        width: 64px;
+        height: 64px;
     }
 
     .logo h1 {

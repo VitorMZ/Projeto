@@ -1,5 +1,3 @@
-const icon = (name) => new URL(`../images/${name}.png`, import.meta.url).href;
-
 const template = document.createElement('template');
 template.innerHTML = `
   <link rel="stylesheet" href="${new URL('./footer.css', import.meta.url).href}">

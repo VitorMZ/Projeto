@@ -33,7 +33,7 @@ input::placeholder {
 }
 
 /* Remove o "x" nativo do input type="search" */
-input:-webkit-search-cancel-button {
+input::-webkit-search-cancel-button {
     display: none;
 }
 
