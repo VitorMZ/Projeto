@@ -24,7 +24,7 @@ template.innerHTML = `
                 <li class="voltaInicio"><a href="">Início</a></li>
                 <li><a href="">Destinos</a></li>
                 <li><a href="">Experiências</a></li>
-                <li><a href="">Login/Cadastro</a></li>
+                <li><a href="./login.html">Login/Cadastro</a></li>
             </ul>
             <div class="plan">
                 <a href="">Planejar Viagem</a>
