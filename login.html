@@ -1,17 +1,20 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./styles/variables.css">
     <link rel="stylesheet" href="./styles/login.css">
     <title>Entrar | Destino Tupiniquim</title>
-<link rel="icon" href="images/logo.png"></head>
+    <link rel="icon" href="images/logo.png">
+</head>
+
 <body>
-<app-header></app-header>
+    <app-header></app-header>
     <main class="login-page">
         <section class="login-scene" aria-label="Destino de viagem">
-            
+
             <div class="scene-copy">
                 <p class="eyebrow">Sua próxima história começa aqui</p>
                 <h1>O Brasil espera por você.</h1>
@@ -29,36 +32,28 @@
 
                 <form class="login-form">
                     <label for="email">E-mail</label>
-                    <input
-                        id="email"
-                        name="email"
-                        type="email"
-                        placeholder="voce@exemplo.com"
-                        autocomplete="email" required
-                    >
+                    <input id="email" name="email" type="email" placeholder="voce@exemplo.com" autocomplete="email"
+                        required>
 
                     <div class="password-label">
                         <label for="password">Senha</label>
                         <a href="contato.html">Esqueceu a senha?</a>
                     </div>
-                    <input
-                        id="password"
-                        name="password"
-                        type="password"
-                        placeholder="Digite sua senha"
-                        autocomplete="current-password" required minlength="6"
-                    >
+                    <input id="password" name="password" type="password" placeholder="Digite sua senha"
+                        autocomplete="current-password" required minlength="6">
 
                     <button type="submit">Entrar</button>
                 </form>
 
                 <p class="signup-prompt">Ainda não tem uma conta? <a href="cadastro.html">Cadastre-se</a></p>
-                
+
             </div>
         </section>
     </main>
-<app-footer></app-footer>
-<script defer src="components/header/header.js"></script>
-<script defer src="components/footer/footer.js"></script>
-<script src="scripts/login.js" defer></script></body>
+    <app-footer></app-footer>
+    <script defer src="components/header/header.js"></script>
+    <script defer src="components/footer/footer.js"></script>
+    <script src="scripts/login.js" defer></script>
+</body>
+
 </html>

@@ -74,7 +74,7 @@ body {
   line-height: 1.02;
 }
 
-.scene-copy > p:last-child {
+.scene-copy>p:last-child {
   max-width: 30rem;
   margin: 1.25rem 0 0;
   color: rgba(255, 255, 255, 0.88);
@@ -236,7 +236,7 @@ body {
     font-size: clamp(2.5rem, 10vw, 3.75rem);
   }
 
-  .scene-copy > p:last-child,
+  .scene-copy>p:last-child,
   .scene-credit {
     display: none;
   }
@@ -275,9 +275,26 @@ body {
   }
 }
 
-.brand img{width:160px;height:100px;object-fit:contain;border:0;border-radius:0}
-.login-page,.login-scene{min-height:calc(100vh - 100px)}
+.brand img {
+  width: 160px;
+  height: 100px;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0
+}
+
+.login-page,
+.login-scene {
+  min-height: calc(100vh - 100px)
+}
 
 /* Texto de orientação legível sobre fundo branco */
-.login-form input::placeholder { color: #52616e; opacity: 1; }
-.login-form input:focus-visible { outline: 2px solid #2676a5; outline-offset: 2px; }
+.login-form input::placeholder {
+  color: #52616e;
+  opacity: 1;
+}
+
+.login-form input:focus-visible {
+  outline: 2px solid #2676a5;
+  outline-offset: 2px;
+}
