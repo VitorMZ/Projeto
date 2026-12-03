@@ -6,14 +6,12 @@
     <link rel="stylesheet" href="./styles/variables.css">
     <link rel="stylesheet" href="./styles/login.css">
     <title>Entrar | Destino Tupiniquim</title>
-</head>
+<link rel="icon" href="images/logo.png"></head>
 <body>
+<app-header></app-header>
     <main class="login-page">
         <section class="login-scene" aria-label="Destino de viagem">
-            <a class="brand" href="./inicial.html" aria-label="Destino Tupiniquim - início">
-                <img src="./images/destino_tupiniquim_logo.png" alt="">
-                <span>Destino Tupiniquim</span>
-            </a>
+            
             <div class="scene-copy">
                 <p class="eyebrow">Sua próxima história começa aqui</p>
                 <h1>O Brasil espera por você.</h1>
@@ -23,7 +21,7 @@
         </section>
 
         <section class="login-panel" aria-labelledby="login-title">
-            <a class="back-link" href="./inicial.html">&larr; Voltar para o início</a>
+            <a class="back-link" href="index.html">&larr; Voltar para o início</a>
             <div class="login-content">
                 <p class="eyebrow">Bem-vindo de volta</p>
                 <h2 id="login-title">Acesse sua conta</h2>
@@ -36,28 +34,31 @@
                         name="email"
                         type="email"
                         placeholder="voce@exemplo.com"
-                        autocomplete="email"
+                        autocomplete="email" required
                     >
 
                     <div class="password-label">
                         <label for="password">Senha</label>
-                        <a href="#">Esqueceu a senha?</a>
+                        <a href="contato.html">Esqueceu a senha?</a>
                     </div>
                     <input
                         id="password"
                         name="password"
                         type="password"
                         placeholder="Digite sua senha"
-                        autocomplete="current-password"
+                        autocomplete="current-password" required minlength="6"
                     >
 
-                    <button type="button">Entrar</button>
+                    <button type="submit">Entrar</button>
                 </form>
 
-                <p class="signup-prompt">Ainda não tem uma conta? <a href="./cadastro.html">Cadastre-se</a></p>
-                <p class="visual-only-note">Página demonstrativa: o acesso ainda não está conectado.</p>
+                <p class="signup-prompt">Ainda não tem uma conta? <a href="cadastro.html">Cadastre-se</a></p>
+                
             </div>
         </section>
     </main>
-</body>
+<app-footer></app-footer>
+<script defer src="components/header/header.js"></script>
+<script defer src="components/footer/footer.js"></script>
+<script src="scripts/login.js" defer></script></body>
 </html>

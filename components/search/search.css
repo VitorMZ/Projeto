@@ -67,3 +67,6 @@ input::-webkit-search-cancel-button {
     width: 24px;
     height: 24px;
 }
+
+input::placeholder { color: #52616e; opacity: 1; }
+.search:focus-within { outline: 2px solid #2676a5; outline-offset: 3px; }

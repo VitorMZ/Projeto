@@ -586,3 +586,13 @@
   text-decoration: none;
   font-size: 13px;
 }
+.logo-img{width:160px;height:85px;object-fit:contain;border-radius:0}.campo select{width:100%;border:0;background:white;font:inherit}.mini-card,.card-oferta-horizontal{cursor:pointer}@media(max-width:700px){.topo-amarelo{flex-wrap:wrap;padding:12px;gap:12px}.topo-amarelo .menu{flex-wrap:wrap;gap:12px}.barra-busca{flex-wrap:wrap}}
+/* Contraste e foco na busca inicial */
+.campo input, .campo select { color: #172A3A; color-scheme: light; }
+.campo input::placeholder { color: #52616e; opacity: 1; }
+.campo input:focus-visible, .campo select:focus-visible { outline: 2px solid #2676a5; outline-offset: 2px; }
+
+/* Texto claro nos cartões escuros; etiquetas claras mantêm texto escuro. */
+.card-oferta-horizontal, .oferta-detalhes, .oferta-detalhes small, .oferta-detalhes strong, .preco-destaque { color: #fff; }
+.badge-preco { color: #172A3A; }
+@media(max-width:700px){.grid-tres,.grid-duas-colunas,.grid-diferenciais{grid-template-columns:1fr}.barra-busca{border-radius:18px;width:100%;}.campo{min-width:120px}.card-oferta-horizontal img{width:38%;}}

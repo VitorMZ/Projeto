@@ -1,3 +1,4 @@
+(() => {
 /*
  * Componente de destino (Web Component).
  * Recebe título, imagem, descrição e link por meio de atributos no HTML.
@@ -8,7 +9,7 @@
 const template = document.createElement('template');
 // Define a estrutura HTML e referencia o CSS específico do cartão.
 template.innerHTML = `
-  <link rel="stylesheet" href="${new URL('./card.css', import.meta.url).href}">
+  <link rel="stylesheet" href="components/card/card.css">
   <article class="card">
     <img class="card-img" src="" alt="">
     <div class="card-body">
@@ -92,4 +93,6 @@ class CardComponent extends HTMLElement {
   }
 }
 
-export { CardComponent };
+customElements.define('app-card', CardComponent);
+
+})();

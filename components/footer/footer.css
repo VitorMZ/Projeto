@@ -188,3 +188,6 @@ footer {
         gap: 1.5rem;
     }
 }
+
+.logo img{width:160px;height:88px;object-fit:contain;border:0;border-radius:0}.logo{width:auto}
+footer{padding:40px 4% 24px}.footer-top{gap:24px;align-items:start}.column ul{padding:0;margin:0}.contact li{overflow-wrap:anywhere}.logo img{width:150px;height:76px}

@@ -1,3 +1,4 @@
+(() => {
 /*
  * Componente de cabeçalho e navegação.
  * O template contém a marca, os links e o menu hambúrguer. A classe controla
@@ -8,12 +9,12 @@
 const template = document.createElement('template');
 // Marca, links de navegação e botão hambúrguer ficam definidos neste HTML.
 template.innerHTML = `
-  <link rel="stylesheet" href="${new URL('./header.css', import.meta.url).href}">
+  <link rel="stylesheet" href="components/header/header.css">
 <header>
-        <div class="logo">
-            <img src="../../images/destino_tupiniquim_logo.png" alt="Logo Destino Tupiniquim">
-            <h1>Destino Tupiniquim</h1>
-        </div>
+        <a class="logo" href="index.html" aria-label="Destino Tupiniquim - início">
+            <img src="images/logo.png" alt="Logo Destino Tupiniquim">
+            
+        </a>
         <a href="" class="menu-icon" role="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
             <span></span>
             <span></span>
@@ -21,14 +22,14 @@ template.innerHTML = `
         </a>
         <nav id="menu">
             <ul class="links">
-                <li class="voltaInicio"><a href="">Início</a></li>
-                <li><a href="">Destinos</a></li>
-                <li><a href="">Experiências</a></li>
+                <li class="voltaInicio"><a href="index.html">Início</a></li>
+                <li><a href="destinos.html">Destinos</a></li>
+                <li><a href="experiencias.html">Experiências</a></li>
                 <li><a href="./login.html">Login/Cadastro</a></li>
             </ul>
             <div class="plan">
-                <a href="">Planejar Viagem</a>
-                <img src="../images/header/aviaoLogo.png" alt="Avião">
+                <a href="agendamento.html">Planejar Viagem</a>
+                <img src="images/header/aviaoLogo.png" alt="Avião">
             </div>
         </nav>
     </header>
@@ -53,6 +54,14 @@ class HeaderComponent extends HTMLElement {
     // Guarda referências ao botão hambúrguer e ao menu de navegação.
     this.menuIcon = this.shadowRoot.querySelector('.menu-icon');
     this.nav = this.shadowRoot.querySelector('nav');
+    let perfil = null;
+    try { perfil = sessionStorage.getItem("perfil"); } catch {}
+    if(perfil){const a=this.nav.querySelector('a[href="./login.html"]');if(a){a.href="perfil.html";a.textContent="Meus dados";}}
+    const current = location.pathname.split('/').pop() || 'index.html';
+    const section = ['destino.html','gramado.html'].includes(current) ? 'destinos.html' : current === 'cadastro.html' ? 'login.html' : current === 'pagamento.html' ? 'agendamento.html' : current;
+    for (const link of this.nav.querySelectorAll('a')) {
+      if (link.getAttribute('href').replace('./','') === section) link.setAttribute('aria-current','page');
+    }
     // Clique/teclado controlam o menu; resize permite fechá-lo ao retornar ao desktop.
     this.menuIcon.addEventListener('click', this.handleMenuClick);
     this.menuIcon.addEventListener('keydown', this.handleMenuKey);
@@ -90,4 +99,6 @@ class HeaderComponent extends HTMLElement {
   }
 }
 
-export { HeaderComponent };
+customElements.define('app-header', HeaderComponent);
+
+})();

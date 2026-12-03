@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Destino Tupiniquim</title>
+<link rel="stylesheet" href="styles/variables.css">
+<link href="styles/home.css" rel="stylesheet"/>
+<link rel="icon" href="images/logo.png"></head>
+<body>
+<!-- 1. CABEÇALHO -->
+<app-header></app-header>
+<!-- 2. APRESENTAÇÃO E BUSCA -->
+<main>
+<section class="hero">
+<span class="etiqueta-amarela">EXPLORAR O BRASIL É ÚNICO</span>
+<h1>O Brasil cabe na sua<br/>próxima aventura</h1>
+<p>Descubra pacotes turísticos completos, destinos paradisíacos e experiências autênticas que só o nosso país oferece</p>
+<form action="destinos.html" class="barra-busca" method="get">
+<div class="campo">
+<small>PARA ONDE VAMOS?</small>
+<input name="q" placeholder="Ex: Jericoacoara, Ceará" type="text"/>
+</div>
+<div class="campo">
+<small>QUANDO?</small>
+<input name="data" placeholder="Selecione as datas" type="date"/>
+</div>
+<div class="campo">
+<small>TIPO DE VIAGEM</small>
+<select aria-label="Tipo de viagem" name="tipo"><option value="">Todos</option><option value="Clássico">Clássico</option><option value="Natureza">Natureza</option><option value="Histórico">Histórico</option><option value="Praia">Praia</option><option value="Cultura">Cultura</option><option value="Aventura">Aventura</option></select>
+</div>
+<button class="btn-buscar" type="submit" aria-label="Buscar destinos">🔍</button>
+</form>
+<a class="btn-quem-somos" href="sobre.html">Quem somos?</a>
+</section>
+<!-- SEÇÃO 2: DESTINOS MAIS DESEJADOS -->
+<section class="destinos-desejados">
+<div class="container">
+<span class="subtitulo-secao">DESTINOS MAIS DESEJADOS</span>
+<h2>Os lugares mais incríveis do Brasil<br/>esperam por você</h2>
+<div class="grid-tres">
+<!-- Card 1 -->
+<div class="card-destino">
+<div class="card-img">
+<img alt="Rio de Janeiro" src="images/fundo/rio-de-janeiro.jpg"/>
+<span class="tag-azul">CLÁSSICO</span>
+</div>
+<div class="card-info">
+<h3>Rio de Janeiro</h3>
+<p class="local">RJ, Brasil</p>
+<div class="card-rodape">
+<div>
+<small>A partir de</small>
+<strong>R$ 450</strong>
+</div>
+<a class="btn-seta" href="destino.html?id=rio">→</a>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="card-destino">
+<div class="card-img">
+<img alt="Lençóis Maranhenses" src="images/lencois.jpg"/>
+<span class="tag-azul">NATUREZA</span>
+</div>
+<div class="card-info">
+<h3>Lençóis Maranhenses</h3>
+<p class="local">MA, Brasil</p>
+<div class="card-rodape">
+<div>
+<small>A partir de</small>
+<strong>R$ 890</strong>
+</div>
+<a class="btn-seta" href="destino.html?id=lencois">→</a>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="card-destino">
+<div class="card-img">
+<img alt="Salvador" src="images/fundo/salvador.jpg"/>
+<span class="tag-azul">HISTÓRICO</span>
+</div>
+<div class="card-info">
+<h3>Salvador</h3>
+<p class="local">BA, Brasil</p>
+<div class="card-rodape">
+<div>
+<small>A partir de</small>
+<strong>R$ 380</strong>
+</div>
+<a class="btn-seta" href="destino.html?id=salvador">→</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 3: OS MELHORES DESTINOS + SEMANA DO CLIENTE -->
+<section class="melhores-e-ofertas">
+<div class="container grid-duas-colunas">
+<!-- COLUNA ESQUERDA: PAINEL AZUL COM 4 CARDS -->
+<div class="painel-melhores">
+<h2>Os melhores destinos</h2>
+<div class="grid-quatro">
+<a class="mini-card" href="destino.html?id=balneario" style="text-decoration:none">
+<img alt="Balneário Camboriú" src="images/fundo/balneario-camboriu.jpg"/>
+<div class="mini-info">
+<strong>Balneário Camboriú</strong>
+<span>R$ 1250</span>
+<small>5 dias / 4 noites</small>
+</div>
+</a>
+<a class="mini-card" href="destino.html?id=cristo" style="text-decoration:none">
+<img alt="Cristo Redentor" src="images/fundo/cristo-redentor.jpg"/>
+<div class="mini-info">
+<strong>Cristo Redentor</strong>
+<span>R$ 990</span>
+<small>3 dias / 2 noites</small>
+</div>
+</a>
+<a class="mini-card" href="destino.html?id=curitiba" style="text-decoration:none">
+<img alt="Curitiba" src="images/fundo/curitiba.jpg"/>
+<div class="mini-info">
+<strong>Curitiba</strong>
+<span>R$ 1100</span>
+<small>6 dias / 5 noites</small>
+</div>
+</a>
+<a class="mini-card" href="gramado.html" style="text-decoration:none">
+<img alt="Gramado" src="images/fundo/gramado.jpg"/>
+<div class="mini-info">
+<strong>Gramado</strong>
+<span>R$ 1250</span>
+<small>5 dias / 4 noites</small>
+</div>
+</a>
+</div>
+</div>
+<!-- COLUNA DIREITA: SEMANA DO CLIENTE + OFERTAS -->
+<div class="coluna-ofertas">
+<div class="banner-cliente">
+<span class="selo-branco">SEMANA DO CLIENTE!</span>
+<p>OFERTAS DE VIAGENS POR ATÉ</p>
+<div class="desconto-gigante">50%</div>
+</div>
+<a class="card-oferta-horizontal" href="destino.html?id=beto" style="text-decoration:none">
+<img alt="Beto Carrero World" src="images/fundo/beto-carrero.jpg"/>
+<div class="oferta-detalhes">
+<small>O MAIOR PARQUE DA AMÉRICA LATINA</small>
+<strong>2 DIAS</strong>
+<span class="badge-preco">VIAGEM ATÉ 6X</span>
+<div class="preco-destaque">R$ 49,99</div>
+</div>
+</a>
+<a class="card-oferta-horizontal" href="gramado.html" style="text-decoration:none">
+<img alt="Gramado" src="images/fundo/gramado-portal.jpg"/>
+<div class="oferta-detalhes">
+<small>VIVA O INVERNO EUROPEU NO SUL DO BRASIL</small>
+<strong>5 DIAS</strong>
+<span class="badge-preco">VIAGEM ATÉ 10X</span>
+<div class="preco-destaque">R$ 144,99</div>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- SEÇÃO FINAL: POR QUE VIAJAR CONOSCO + RODAPÉ -->
+<section class="secao-final">
+<div class="container">
+<div class="cabecalho-final">
+<span class="subtitulo-final">POR QUE VIAJAR CONOSCO</span>
+<h2>Uma experiência descomplicada<br/>do início ao fim</h2>
+</div>
+<div class="grid-diferenciais">
+<div class="card-diferencial">
+<div class="icone-box">🌐</div>
+<h3>Roteiros Exclusivos</h3>
+<p>Experiências desenhadas por especialistas locais para você vivenciar a verdadeira cultura de cada região do Brasil.</p>
+</div>
+<div class="card-diferencial">
+<div class="icone-box">🛡️</div>
+<h3>Suporte 24/7</h3>
+<p>Nossa equipe brasileira está de prontidão a qualquer hora do dia ou da noite para garantir uma viagem sem imprevistos.</p>
+</div>
+<div class="card-diferencial">
+<div class="icone-box">⭐</div>
+<h3>Melhor Preço Garantido</h3>
+<p>Parcerias diretas com os melhores hotéis, pousadas e receptivos locais para oferecer tarifas imperdíveis.</p>
+</div>
+</div>
+
+</div>
+</section>
+</main>
+<app-footer></app-footer>
+<script defer src="components/header/header.js"></script>
+<script defer src="components/footer/footer.js"></script></body>
+</html>

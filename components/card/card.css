@@ -118,3 +118,8 @@
         height: 200px;
     }
 }
+
+.card-title { color: #fff; }
+.card-text { color: #172A3A; }
+
+:host([hidden]) { display: none !important; }

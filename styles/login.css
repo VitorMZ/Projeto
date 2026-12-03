@@ -27,7 +27,7 @@ body {
   color: var(--text-light);
   background:
     linear-gradient(180deg, rgba(7, 59, 76, 0.38), rgba(7, 59, 76, 0.78)),
-    url("../images/fundo/fundo praia pagina principal.avif") center / cover no-repeat;
+    url("../images/fundo/fundo-fundo.jpg") center / cover no-repeat;
 }
 
 .brand {
@@ -274,3 +274,10 @@ body {
     min-height: calc(100vh - 16rem);
   }
 }
+
+.brand img{width:160px;height:100px;object-fit:contain;border:0;border-radius:0}
+.login-page,.login-scene{min-height:calc(100vh - 100px)}
+
+/* Texto de orientação legível sobre fundo branco */
+.login-form input::placeholder { color: #52616e; opacity: 1; }
+.login-form input:focus-visible { outline: 2px solid #2676a5; outline-offset: 2px; }

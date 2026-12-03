@@ -1,44 +1,8 @@
-/*
- * Página que apresenta os destinos disponíveis.
- * Ao ser conectada ao documento, insere o componente de busca e uma grade
- * de cartões preenchidos com os dados de cada destino.
- */
+(() => {
+// Dados e componentes do site.
+const destinos=[['rio','Rio de Janeiro','RJ','Clássico',450,'Conheça as praias de Copacabana e Ipanema, o Cristo Redentor e o Pão de Açúcar.'],['lencois','Lençóis Maranhenses','MA','Natureza',890,'Dunas de areia branca e lagoas cristalinas: uma experiência inesquecível em meio à natureza.'],['salvador','Salvador','BA','Histórico',380,'Conheça o Pelourinho, as belas praias, a música e a culinária baiana.'],['balneario','Balneário Camboriú','SC','Praia',380,'Praias, arranha-céus, gastronomia e diversão para todas as idades.'],['cristo','Cristo Redentor','RJ','Histórico',380,'Conheça um dos símbolos do Brasil e a vista da Cidade Maravilhosa.'],['curitiba','Curitiba','PR','Cultura',380,'Conheça o Jardim Botânico, o Museu Oscar Niemeyer e o centro histórico.'],['gramado','Gramado','RS','Cultura',380,'Arquitetura alpina, clima aconchegante e ruas floridas na Serra Gaúcha.'],['beto','Beto Carrero','SC','Aventura',380,'Brinquedos radicais, shows e atrações para toda a família em Penha.'],['torres','Torres','RS','Natureza',380,'Falésias de basalto esculpidas pelo mar e a energia vibrante do ecoturismo.'],['praia-grande','Praia Grande','SC','Natureza',380,'Cânions, Serra do Mar e inesquecíveis voos de balão.'],['missoes','São Miguel das Missões','RS','Histórico',380,'Explore o sítio arqueológico das reduções jesuíticas no Rio Grande do Sul.']];
 
-// Componente de página responsável por montar a listagem de destinos.
-export class searchPage extends HTMLElement {
-  // Quando a página é conectada, insere o campo de busca e os cartões no elemento.
-  connectedCallback() {
-    // Cada <app-card> recebe seus dados por atributos, que são lidos pelo componente Card.
-    this.innerHTML =  `
-                    <app-search></app-search>
-                    <section class="destinos">
-                                <app-card
-                                    title="Torres"
-                                    image="images/destinos/torres.png"
-                                    description="Torres encanta com suas deslumbrantes falésias de basalto esculpidas pelo 
-                                    mar, sendo a única praia gaúcha com paredões de rocha à beira-d'água. 
-                                    O destino combina a energia vibrante do ecoturismo."
-                                    href="_blank"></app-card>
-                                <app-card
-                                    title="Praia Grande"
-                                    image="images/destinos/praia-grande.png"
-                                    description="Descubra a fascinante Praia Grande, o destino gaúchos dos cânions e das 
-                                    alturas, onde a imponente Serra do Mar abraça o turismo de aventura com voos 
-                                    inesquecíveis de balão."
-                                    href="_blank"></app-card>
-                                <app-card
-                                    title="Gramado"
-                                    image="images/destinos/gramado.png"
-                                    description="Gramado transporta você para um charmoso refúgio europeu na serra gaúcha, 
-                                    famoso por sua arquitetura alpina, clima aconchegante e ruas floridas."
-                                    href="_blank"></app-card>
-                                <app-card
-                                    title="Praia São Miguel das Missões"
-                                    image="images/destinos/sao-miguel-das-missoes.png"
-                                    description="Viaje no tempo com a nossa agência e explore o grandioso Sítio Arqueológico 
-                                    de São Miguel das Missões, berço histórico das reduções jesuíticas no Rio Grande do Sul."
-                                    href="_blank"></app-card>
-                        </section>
-        `;
-    }
-}
+class searchPage extends HTMLElement { connectedCallback(){const q=new URLSearchParams(location.search);const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();this.innerHTML='<h1>Explore os destinos</h1><app-search></app-search><label class="filter-label">Tipo de viagem <select id="tipo"><option value="">Todos</option><option>Clássico</option><option>Natureza</option><option>Histórico</option><option>Praia</option><option>Cultura</option><option>Aventura</option></select></label><section class="destinos"></section><p class="empty" hidden>Nenhum destino encontrado.</p>';const grid=this.querySelector('.destinos');for(const d of destinos){const card=document.createElement('app-card');card.setAttribute('title',d[1]);card.setAttribute('image','images/'+d[0]+'.jpg');card.setAttribute('description',d[5]);card.setAttribute('href',(d[0]==='gramado'?'gramado.html':'destino.html?id='+d[0])+(q.get('data')?(d[0]==='gramado'?'?':'&')+'data='+encodeURIComponent(q.get('data')):''));card.dataset.search=d.slice(1,4).join(' ');card.dataset.type=d[3];grid.append(card)}const search=this.querySelector('app-search').shadowRoot;const input=search.querySelector('input');input.value=q.get('q')||'';const tipo=this.querySelector('#tipo');tipo.value=q.get('tipo')||'';const filter=()=>{let count=0;for(const c of grid.children){c.hidden=!norm(c.dataset.search).includes(norm(input.value))||!!(tipo.value&&c.dataset.type!==tipo.value);if(!c.hidden)count++}this.querySelector('.empty').hidden=!!count};input.addEventListener('input',filter);tipo.addEventListener('change',filter);search.querySelector('button').addEventListener('click',filter);filter();}}
+
+customElements.define('app-search-page', searchPage);
+})();

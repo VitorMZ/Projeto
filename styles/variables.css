@@ -10,7 +10,7 @@
   --font-primary: Arial, sans-serif;
 
   /* Cores do header e footer */
-  --colorFotHedBg: #D1B900;
+  --colorFotHedBg: #172A3A;
   --color-dark: #073B4C;
   --color-highlight: #FFD166;
   --color-muted: #576F76;
@@ -24,7 +24,7 @@
   --bg-light: #f9f9f9;
 
   /* Cards de destino */
-  --bg-card-text: #DCE6FF;
+  --bg-card-text: #DDE3E8;
 
   /* Detalhes */
   --border-footer: rgba(0, 0, 0, 0.45);

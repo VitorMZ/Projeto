@@ -1,0 +1,1 @@
+document.querySelector(".login-form").addEventListener("submit",e=>{e.preventDefault();const email=e.target.email.value;sessionStorage.setItem("perfil",JSON.stringify({nome:email.split("@")[0],email}));location.href="perfil.html";});
